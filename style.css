@@ -1,0 +1,154 @@
+*{
+    font-family:sans-serif;
+}
+.main{
+    height: 64vh;
+    width: 25vw;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    border: 1px solid rgba(207, 204, 204, 0.685);
+    left: 37vw;
+    top: 1vw;
+    position: absolute;
+}
+
+
+.logo{
+    margin: 1vw 6vw;
+    width: 170px;
+    height: 110px;
+}
+ 
+input{
+    width: 19vw;
+    height: 5.5vh;
+    margin: 0.2vw 2.5vw;
+    border: 1px solid rgba(207, 204, 204, 0.685);   
+    background-color: #FAFAFA;
+    border-radius: 3px;
+    bottom: 1.7vh;
+    position: relative;
+}
+input::placeholder{
+    align-content: center;
+    color: rgba(102, 96, 96, 0.658);
+    font-size: 12px;
+    left: 1vh;
+    position: relative;
+}
+
+
+button{
+    width: 19vw;
+    height: 5.5vh;
+    margin: 0.2vw 2.5vw;
+    border: 1px solid rgba(207, 204, 204, 0.685);   
+    background-color: #4CB5F9;
+    border-radius: 8px;
+    color: white;
+}
+
+hr{
+    width: 8vw;
+    margin-left: 2vw;
+    display: inline-block;
+    border: 0.6px solid rgba(207, 204, 204, 0.685);
+    top: 0.5vw;
+    position: relative;
+}
+p{
+    display: inline-block;
+    left: 1vw;
+    top: 0.3vw;
+    color: rgba(102, 96, 96, 0.658);
+    position: relative;
+    font-size: 14px;
+}
+
+svg{
+    color: #0095F6;
+    position: relative;
+    left: 7vw;
+    top: 1.5vh;
+}
+.log{
+    text-decoration: none;
+    color: #0095F6;
+    font-size: 14px;
+    font-weight: 500;
+    left: 7vw;
+    top: 1vh;
+    position: relative;
+}
+.log:hover{
+    color: black;
+}
+.for{
+    position: relative;
+    top: 3vw;
+    font-size: 13px;
+    left: -3vw;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.733);
+}
+
+
+.border2{
+    height: 10vh;
+    width: 25vw;
+    border: 1px solid rgba(207, 204, 204, 0.685);
+    left: 37vw;
+    top: 32vw;
+    position: absolute;
+}
+.para2{
+    color: black;
+    font-size: 13px;
+    top: 1.7vh;
+    left: 5vw;
+
+}
+.sign{
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    left: 5vw;
+    top: 0.8vw;
+    color: #0095F6;
+    font-size: 13px;
+}
+.the{
+    color: black;
+    position: relative;
+    left: 46vw;
+    top: 37vw;
+}
+
+.imgg{
+    height: 6vh;
+    width: 8vw;
+    position: relative;
+    top: 41vw;
+    left: 34.5vw;
+}
+.img1{
+    width: 10vw;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
